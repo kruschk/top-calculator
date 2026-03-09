@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+button {
+    font-size: 2em;
+}
+
+h1 {
+    text-align: center;
+}
+
+#calculator {
+    aspect-ratio: 2 / 3;
+    background-color: green;
+    border-radius: 16px;
+    border: 2px solid black;
+    box-sizing: border-box;
+    display: grid;
+    gap: 8px;
+    grid-template-areas:
+        "viewport viewport viewport viewport"
+        "clear    clear    clear    divide"
+        "seven    eight    nine     multiply"
+        "four     five     six      subtract"
+        "one      two      three    add"
+        "zero     point    evaluate evaluate";
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    height: 90vmin;
+    margin: 8px auto;
+    padding: 8px;
+}
+
+#viewport {
+    background-color: grey;
+    border-radius: 4px;
+    font-size: 2em;
+    grid-area: viewport;
+    padding: 4px;
+    text-align: end;
+}
+
+#clear {
+    grid-area: clear;
+}
+
+#add {
+    grid-area: add;
+}
+
+#subtract {
+    grid-area: subtract;
+}
+
+#multiply {
+    grid-area: multiply;
+}
+
+#divide {
+    grid-area: divide;
+}
+
+#evaluate {
+    grid-area: evaluate;
+}
+
+#point {
+    grid-area: point;
+}
+
+#zero {
+    grid-area: zero;
+}
+
+#one {
+    grid-area: one;
+}
+
+#two {
+    grid-area: two;
+}
+
+#three {
+    grid-area: three;
+}
+
+#four {
+    grid-area: four;
+}
+
+#five {
+    grid-area: five;
+}
+
+#six {
+    grid-area: six;
+}
+
+#seven {
+    grid-area: seven;
+}
+
+#eight {
+    grid-area: eight;
+}
+
+#nine {
+    grid-area: nine;
+}
